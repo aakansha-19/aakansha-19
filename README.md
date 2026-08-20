@@ -111,11 +111,11 @@ I'm currently interested in opportunities involving:
 
 ---
 
-## 📊 GitHub Stats
+## 🐍 Contribution Activity
 
-![Aakansha's GitHub Stats](https://github-readme-stats.vercel.app/api?username=aakansha-19&show_icons=true&theme=tokyonight)
-
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=aakansha-19&layout=compact&theme=tokyonight)
+<p align="center">
+  <img src="https://raw.githubusercontent.com/Platane/snk/output/github-contribution-grid-snake.svg" alt="GitHub contribution snake animation" />
+</p>
 
 ---
 
